@@ -1,0 +1,1 @@
+PWA source files for Simple Writing Tool Pro. This is NOT a Microsoft Store submission package. Upload these files to an HTTPS web host, add suitable PNG icons (192x192 and 512x512 recommended), test the deployed app, then use PWABuilder to create a Microsoft Store package. No payment system is implemented. All features are currently free.
